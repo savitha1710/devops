@@ -1,9 +1,10 @@
 name: Build Project
 
+
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   build:
@@ -15,3 +16,4 @@ jobs:
 
       - name: Build Step
         run: echo "Build Successful"
+
